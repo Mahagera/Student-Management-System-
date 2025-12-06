@@ -12,7 +12,7 @@ import mysql.connector
 
 class DatabaseConnection:
     def __init__(self,host="localhost", user="root",
-                 password="Kisika121314@", database="school"):
+                 password="xxxxxxxx", database="school"):
         self.host=host
         self.user=user
         self.password=password
